@@ -1,0 +1,15 @@
+C:\Users\ASUS\source\repos\oop1\oop1\bin\Debug\net10.0\oop1.exe
+C:\Users\ASUS\source\repos\oop1\oop1\bin\Debug\net10.0\oop1.deps.json
+C:\Users\ASUS\source\repos\oop1\oop1\bin\Debug\net10.0\oop1.runtimeconfig.json
+C:\Users\ASUS\source\repos\oop1\oop1\bin\Debug\net10.0\oop1.dll
+C:\Users\ASUS\source\repos\oop1\oop1\bin\Debug\net10.0\oop1.pdb
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\oop1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\oop1.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\oop1.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\oop1.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\oop1.sourcelink.json
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\oop1.dll
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\refint\oop1.dll
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\oop1.pdb
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\oop1.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\oop1\oop1\obj\Debug\net10.0\ref\oop1.dll
